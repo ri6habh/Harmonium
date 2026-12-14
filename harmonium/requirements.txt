@@ -1,0 +1,4 @@
+# pygame 2.6+ is required: older pygame cannot build sound
+# buffers with numpy 2.x (app would start but stay silent).
+pygame>=2.6
+numpy
